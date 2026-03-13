@@ -21,7 +21,7 @@ GitHub API
 
 Clone the repository:
 
-git clone https://github.com/yourusername/github-profile-viewer.git
+git clone https://github.com/deepak-pro77github-profile-viewer.git
 
 Navigate into the project folder:
 
@@ -47,3 +47,4 @@ Public Repositories: 8
 
 Deepak Kumar
 Python Developer | Learning by building real-world projects
+
